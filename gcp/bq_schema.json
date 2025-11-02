@@ -1,0 +1,9 @@
+[
+  {"name":"engine_id","type":"STRING"},
+  {"name":"ts","type":"TIMESTAMP"},
+  {"name":"temp","type":"FLOAT"},
+  {"name":"vibration","type":"FLOAT"},
+  {"name":"pressure","type":"FLOAT"},
+  {"name":"speed","type":"FLOAT"},
+  {"name":"rul","type":"FLOAT","mode":"NULLABLE"}
+]
